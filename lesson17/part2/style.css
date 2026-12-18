@@ -1,0 +1,77 @@
+:root{
+    --primary-color: #06206a;
+    --secondery-color: #fff;
+    --padding: 20px;
+}
+
+h1{
+    background-color: var(--primary-color);
+    color: var(--secondery-color);
+    padding: var(--padding);
+}
+
+
+p{
+   background-color: var(--primary-color);
+    color: var(--secondery-color);
+    padding: var(--padding);  
+}
+
+#exmple-one{
+    
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    background: #BADA55;
+
+}
+
+#exmple-two{
+
+       margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    border: 3px solid #BADA55 ;
+
+}
+
+#exmple-three{
+     margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    background: url(../d-koi-GU_nNLVna_4-unsplash.jpg);
+}
+
+#exmple-four{
+
+       margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius:5px 60px 5px;
+    background: #BADA55;
+
+
+}
+
+
+#exmple-five{
+
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px/30px;
+    background: #BADA55;
+}
+
+
+#exmple-six{
+
+     margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 30px/10px;
+    background: #BADA55;
+}
